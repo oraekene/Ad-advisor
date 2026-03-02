@@ -1,0 +1,5 @@
+{
+  "name": "Attribution AI",
+  "description": "Simulated funnel attribution model using AI agents to predict ad ROI.",
+  "requestFramePermissions": []
+}
